@@ -1,10 +1,8 @@
-<h1 align="center">Merhaba, ben Emre 👋</h1>
+<h1 align="center">Emre Sezer</h1>
 
 <h3 align="center">Full-Stack Yazılım Geliştirici | Web · Mobil · Masaüstü</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Node.js+%26+React+ile+uçtan+uca+çözümler;Temiz+kod%2C+ölçeklenebilir+mimari;Yeni+teknolojilere+hızla+adapte+olurum" alt="Typing SVG" />
-</p>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/Konum-Kocaeli%2C%20Türkiye-2F80ED?style=flat-square" />
@@ -22,8 +20,8 @@
 - 🗄️ Eğitim sürecinde **PostgreSQL, MySQL, MSSQL, MariaDB** gibi ilişkisel veri tabanlarında pratik deneyim kazandım
 - 🖥️ **Hyper-V** ve **VMware** sanallaştırma altyapılarında da çalıştım
 - 💼 **Open Yazılım** bünyesindeki stajımda **C# & CefSharp** teknolojileriyle otobüs seferlerini listeleyen bir veri çekme ve otomasyon projesi geliştirdim
-- 📱 Mezuniyet sonrasında edindiğim deneyimi mobil tarafa taşıyarak, **eğitim sektörüne yönelik kapsamlı bir mobil uygulama** projesi geliştiriyorum
-- 🧹 Temiz kod prensiplerine odaklanan, yeni teknolojilere hızla adapte olan ve problem çözmeyi seven bir geliştiriciyim
+- 📱 Mezuniyet sonrasında edindiğim deneyimi mobil tarafa taşıyarak, **eğitim sektörüne yönelik kapsamlı bir mobil uygulama** geliştirdim ve yayına aldım: [kazanimplus.com](https://kazanimplus.com)
+- 🧹 Clean code prensiplerine odaklanan, yeni teknolojilere hızla adapte olan ve problem çözmeyi seven bir geliştiriciyim
 
 ---
 
@@ -55,22 +53,10 @@
 |---|---|---|
 | 🍔 **Yemek Sipariş Platformu (Bitirme Projesi)** | Uçtan uca, kapsamlı bir yemek sipariş platformu klonu | `Node.js` `React` |
 | 🚌 **Otobüs Sefer Otomasyonu** | Open Yazılım stajı kapsamında geliştirilen, otobüs seferlerini listeleyen veri çekme ve otomasyon uygulaması | `C#` `CefSharp` |
-| 📱 **Eğitim Mobil Uygulaması** *(devam ediyor)* | Eğitim sektörüne yönelik kapsamlı bir mobil uygulama | `Mobil` |
-
----
-
-### 🔭 Şu An Üzerinde Çalıştığım
-
-Eğitim sektörüne yönelik kapsamlı bir **mobil uygulama** projesinin geliştirme sürecini sürdürüyorum.
+| 📱 **[Kazanım Plus](https://kazanimplus.com)** | Eğitim sektörüne yönelik kapsamlı bir proje
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=KULLANICI_ADINIZ&style=flat-square&color=2F80ED" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=lEmre-953&style=flat-square&color=2F80ED" alt="profile views" />
 </p>
-
-<!--
-  Not: "KULLANICI_ADINIZ" alanını kendi GitHub kullanıcı adınızla değiştirin.
-  Dilerseniz LinkedIn, e-posta veya kişisel web sitesi gibi iletişim
-  bağlantılarını da bu README'nin sonuna ekleyebilirsiniz.
--->
