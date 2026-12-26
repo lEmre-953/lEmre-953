@@ -54,9 +54,3 @@ Yedi otobüs firmasının seferlerini aynı anda arayıp tek listede gösteren W
 - iyzico ile ödeme (sandbox) ve bileti e-postayla gönderme
 
 `C#` `Windows Forms` `CefSharp` `MySQL`
-
-### Yemek Sipariş Platformu
-
-Bitirme projem. Backend'ini ve frontend'ini uçtan uca yazdım.
-
-`Node.js` `React`
