@@ -1,62 +1,28 @@
-<h1 align="center">Emre Sezer</h1>
+# Emre Sezer
 
-<h3 align="center">Full-Stack Yazılım Geliştirici | Web · Mobil · Masaüstü</h3>
+Bilgisayar programcısı. Web, mobil ve masaüstü uygulamalar geliştiriyorum.
 
+[LinkedIn](https://www.linkedin.com/in/emre-sezer-31b2a3399) · [kazanimplus.com](https://kazanimplus.com) · Kocaeli
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,ts,react,nextjs,nodejs,postgres,mysql,git&theme=dark">
+  <img alt="C#, .NET, TypeScript, React, Next.js, Node.js, PostgreSQL, MySQL, Git" src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,nextjs,nodejs,postgres,mysql,git&theme=light" height="40">
+</picture>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Konum-Kocaeli%2C%20Türkiye-2F80ED?style=flat-square" />
-  <img src="https://img.shields.io/badge/Eğitim-Bilgisayar%20Programcılığı%20%7C%20Düzce%20Üniversitesi-2F80ED?style=flat-square" />
-</p>
+## Projeler
 
----
+<a href="https://kazanimplus.com"><img align="left" src="assets/kazanimplus.png" alt="KazanımPlus logosu" width="64" hspace="12"></a>
 
-### 🙋‍♂️ Hakkımda
+**[KazanımPlus](https://kazanimplus.com)** · [App Store](https://apps.apple.com/tr/app/id6816445350) · [Google Play](https://play.google.com/store/apps/details?id=com.kazanimplus.app)<br>
+Öğretmenler için kazanım, plan ve tutanak takibi. İçinde yapay zeka asistanı var.<br>
+`React Native` `TypeScript` `Next.js`
 
-- 🎓 **Düzce Üniversitesi** Bilgisayar Programcılığı bölümü mezunuyum
-- 📍 **Kocaeli**'de ikamet ediyorum
-- 💻 Modern **web, mobil ve masaüstü** yazılım teknolojileri üzerine **uçtan uca çözümler** geliştiriyorum
-- 🎓 Bitirme projem kapsamında **Node.js & React** mimarisiyle kapsamlı bir **yemek sipariş platformu klonu** inşa ettim
-- 🗄️ Eğitim sürecinde **PostgreSQL, MySQL, MSSQL, MariaDB** gibi ilişkisel veri tabanlarında pratik deneyim kazandım
-- 🖥️ **Hyper-V** ve **VMware** sanallaştırma altyapılarında da çalıştım
-- 💼 **Open Yazılım** bünyesindeki stajımda **C# & CefSharp** teknolojileriyle otobüs seferlerini listeleyen bir veri çekme ve otomasyon projesi geliştirdim
-- 📱 Mezuniyet sonrasında edindiğim deneyimi mobil tarafa taşıyarak, **eğitim sektörüne yönelik kapsamlı bir mobil uygulama** geliştirdim ve yayına aldım: [kazanimplus.com](https://kazanimplus.com)
-- 🧹 Clean code prensiplerine odaklanan, yeni teknolojilere hızla adapte olan ve problem çözmeyi seven bir geliştiriciyim
+<br clear="left">
 
----
+**[OpenBilet](https://github.com/lEmre-953/openbilet)**<br>
+Yedi otobüs firmasının seferlerini tek ekranda arayan masaüstü uygulaması.<br>
+`C#` `CefSharp` `MySQL`
 
-### 🛠️ Teknoloji Yığını
-
-<p align="left">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/Hyper--V-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
-
----
-
-### 🚀 Öne Çıkan Projeler
-
-| Proje | Açıklama | Teknolojiler |
-|---|---|---|
-| 🍔 **Yemek Sipariş Platformu (Bitirme Projesi)** | Uçtan uca, kapsamlı bir yemek sipariş platformu klonu | `Node.js` `React` |
-| 🚌 **Otobüs Sefer Otomasyonu** | Open Yazılım stajı kapsamında geliştirilen, otobüs seferlerini listeleyen veri çekme ve otomasyon uygulaması | `C#` `CefSharp` |
-| 📱 **[Kazanım Plus](https://kazanimplus.com)** | Eğitim sektörüne yönelik kapsamlı bir proje
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=lEmre-953&style=flat-square&color=2F80ED" alt="profile views" />
-</p>
+**Yemek Sipariş Platformu**<br>
+Bitirme projem.<br>
+`Node.js` `React`
